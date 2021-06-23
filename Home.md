@@ -1,3 +1,3 @@
-[常见问题与解答](https://github.com/mengkunsoft/MKOnlineMusicPlayer/wiki/常见问题)
+因收到 DMCA 通知，本项目已移除所有后端代码，仅保留前端功能。
 
-[网易云 与 COOKIE](https://github.com/mengkunsoft/MKOnlineMusicPlayer/wiki/网易云音乐问题)
+[常见问题与解答](https://github.com/mengkunsoft/MKOnlineMusicPlayer/wiki/常见问题)
